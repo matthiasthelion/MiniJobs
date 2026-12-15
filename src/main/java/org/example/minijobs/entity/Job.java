@@ -1,8 +1,7 @@
 package org.example.minijobs.entity;
 
 import jakarta.persistence.*;
-import lombok.Getter;
-import lombok.Setter;
+import lombok.*;
 import org.example.minijobs.utility.SnowflakeId;
 
 import java.math.BigDecimal;
@@ -12,6 +11,9 @@ import java.time.LocalDateTime;
 @Table(name = "jobs")
 @Getter
 @Setter
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
 public class Job {
 
     @Id
