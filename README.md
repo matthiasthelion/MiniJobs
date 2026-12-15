@@ -2,7 +2,7 @@
 
 Hệ thống RESTful API quản lý công ty, tin tuyển dụng và hồ sơ ứng tuyển được xây dựng bằng **Java 17** và **Spring Boot 3**.
 
-## 🛠 Công nghệ sử dụng
+## Công nghệ sử dụng
 * **Ngôn ngữ & Framework:** Java 17, Spring Boot 3.x
 * **Cơ sở dữ liệu:** MySQL / PostgreSQL
 * **Database Migration:** Flyway (`src/main/resources/db/migration`)
@@ -12,7 +12,7 @@ Hệ thống RESTful API quản lý công ty, tin tuyển dụng và hồ sơ �
 
 ---
 
-## ⚙️ Hướng dẫn cài đặt và chạy dự án
+## Hướng dẫn cài đặt và chạy dự án
 
 ### 1. Chuẩn bị môi trường
 * Cài đặt **JDK 17+** và **Maven 3.8+** (hoặc dùng `./mvnw` có sẵn trong project).
@@ -51,7 +51,7 @@ Mở terminal tại thư mục gốc của dự án và chạy các lệnh sau:
 
 ---
 
-## 📌 Tài liệu API & Ví dụ Request
+## Tài liệu API & Ví dụ Request
 
 ### 1. Quản lý Công ty (Companies)
 * **Tạo mới công ty:** `POST /companies`
